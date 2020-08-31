@@ -12,7 +12,7 @@
 > ## **Schema** 
 ---
 
-![Schema Diagram](./images/schema.png)
+![Schema Diagram]![Schema Diagram](./images/schema.png)
 
 ---
 
