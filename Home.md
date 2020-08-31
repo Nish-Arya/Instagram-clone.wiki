@@ -49,6 +49,7 @@
     id: 1,
     userId: 6,
     postId: 3,
+    body: "That is a great demo post!"
    }
   }
 }
