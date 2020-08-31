@@ -30,6 +30,12 @@
     updatedAt: "2020-08-29T16:21:07.669Z",
     },
   }
+  users: {
+   1: {
+    id: 1,
+    username: "Demo-lition"
+   }
+  }
   posts: {
     1: {
       id: 1,
